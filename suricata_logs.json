@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-12-17T10:01:12",
+    "src_ip": "185.220.101.1",
+    "dest_ip": "192.0.2.10",
+    "service": "nginx 1.18.0",
+    "alert": "ET SCAN Potential SSH Scan",
+    "severity": 2,
+    "count": 15
+  },
+  {
+    "timestamp": "2026-12-17T10:04:30",
+    "src_ip": "198.51.100.44",
+    "dest_ip": "192.0.2.15",
+    "service": "log4j 2.14.1",
+    "alert": "ET EXPLOIT Apache Log4j RCE Attempt",
+    "severity": 1,
+    "count": 40
+  },
+  {
+    "timestamp": "2026-12-17T10:08:05",
+    "src_ip": "203.0.113.7",
+    "dest_ip": "192.0.2.20",
+    "service": "openssl 1.1.1k",
+    "alert": "ET POLICY Suspicious DNS Query",
+    "severity": 3,
+    "count": 4
+  },
+  {
+    "timestamp": "2026-12-17T10:12:48",
+    "src_ip": "192.0.2.99",
+    "dest_ip": "192.0.2.10",
+    "service": "openssh 8.2p1",
+    "alert": "ET INFO Normal Connection",
+    "severity": 4,
+    "count": 2
+  }
+]

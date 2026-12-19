@@ -1,0 +1,8 @@
+{
+  "suricata_log_path": "suricata_logs.json",
+  "cvss_threshold": 7.0,
+  "vt_malicious_threshold": 3,
+  "timeout_seconds": 5,
+  "report_json": "threat_report.json",
+  "report_csv": "threat_report.csv"
+}

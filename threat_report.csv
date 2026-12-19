@@ -1,0 +1,5 @@
+src_ip,service,alert,event_count,vt_malicious,cve,cvss,risk_score,risk_level,action
+198.51.100.44,log4j 2.14.1,ET EXPLOIT Apache Log4j RCE Attempt,40,19,CVE-2021-44228,10.0,100.0,критический,БЛОКИРОВКА IP 198.51.100.44 + уведомление в Telegram/Email
+185.220.101.1,nginx 1.18.0,ET SCAN Potential SSH Scan,15,8,CVE-2021-23017,7.7,62.0,высокий,Отправка уведомления аналитику об IP 185.220.101.1
+203.0.113.7,openssl 1.1.1k,ET POLICY Suspicious DNS Query,4,1,CVE-2021-3712,5.9,33.5,низкий,Записано в журнал (угроза низкая)
+192.0.2.99,openssh 8.2p1,ET INFO Normal Connection,2,0,нет критических,2.1,11.5,низкий,Записано в журнал (угроза низкая)

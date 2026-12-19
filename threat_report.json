@@ -1,0 +1,50 @@
+[
+  {
+    "src_ip":"198.51.100.44",
+    "service":"log4j 2.14.1",
+    "alert":"ET EXPLOIT Apache Log4j RCE Attempt",
+    "event_count":40,
+    "vt_malicious":19,
+    "cve":"CVE-2021-44228",
+    "cvss":10.0,
+    "risk_score":100.0,
+    "risk_level":"критический",
+    "action":"БЛОКИРОВКА IP 198.51.100.44 + уведомление в Telegram\/Email"
+  },
+  {
+    "src_ip":"185.220.101.1",
+    "service":"nginx 1.18.0",
+    "alert":"ET SCAN Potential SSH Scan",
+    "event_count":15,
+    "vt_malicious":8,
+    "cve":"CVE-2021-23017",
+    "cvss":7.7,
+    "risk_score":62.0,
+    "risk_level":"высокий",
+    "action":"Отправка уведомления аналитику об IP 185.220.101.1"
+  },
+  {
+    "src_ip":"203.0.113.7",
+    "service":"openssl 1.1.1k",
+    "alert":"ET POLICY Suspicious DNS Query",
+    "event_count":4,
+    "vt_malicious":1,
+    "cve":"CVE-2021-3712",
+    "cvss":5.9,
+    "risk_score":33.5,
+    "risk_level":"низкий",
+    "action":"Записано в журнал (угроза низкая)"
+  },
+  {
+    "src_ip":"192.0.2.99",
+    "service":"openssh 8.2p1",
+    "alert":"ET INFO Normal Connection",
+    "event_count":2,
+    "vt_malicious":0,
+    "cve":"нет критических",
+    "cvss":2.1,
+    "risk_score":11.5,
+    "risk_level":"низкий",
+    "action":"Записано в журнал (угроза низкая)"
+  }
+]
